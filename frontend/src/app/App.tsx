@@ -394,10 +394,10 @@ function AppContent() {
 
             <div className="space-y-3 text-xs text-gray-600">
               <div className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-gray-400" />
-                <div>
+                <Mail className="w-4 h-4 text-gray-400 shrink-0" />
+                <div className="min-w-0">
                   <p className="text-[10px] text-gray-400 font-semibold uppercase">Email Address</p>
-                  <p className="font-medium text-gray-700">{user.email}</p>
+                  <p className="font-medium text-gray-700 break-anywhere">{user.email}</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -602,11 +602,11 @@ function AppContent() {
   );
 
   return (
-    <div style={{ fontFamily: "Inter, system-ui, sans-serif" }} className="flex app-viewport-height w-full overflow-hidden bg-[#f4f6f8] text-[#111827] text-sm select-none">
+    <div style={{ fontFamily: "Inter, system-ui, sans-serif" }} className="flex h-screen app-viewport-height w-full overflow-hidden bg-[#f4f6f8] text-[#111827] text-sm select-none">
       <Toaster />
       
-      {/* ── Sidebar — desktop rail (in-flow, unchanged) ── */}
-      <aside className="hidden md:flex w-[200px] shrink-0 flex-col bg-[#0f2d1e] text-[#d1fae5] overflow-y-auto z-10 shadow-lg">
+      {/* ── Sidebar — desktop rail (static, full viewport height) ── */}
+      <aside className="hidden md:flex w-[200px] shrink-0 h-full flex-col bg-[#0f2d1e] text-[#d1fae5] overflow-y-auto z-10 shadow-lg">
         {renderSidebarBrand()}
         {renderSidebarNav()}
         {renderSidebarFooter()}
@@ -647,7 +647,7 @@ function AppContent() {
       )}
 
       {/* ── Main area ── */}
-      <div className="flex-1 min-w-0 flex flex-col overflow-hidden relative">
+      <div className="flex-1 min-w-0 h-full flex flex-col overflow-hidden relative">
 
         {/* Topbar */}
         <header className="h-[56px] bg-white border-b border-black/[0.07] flex items-center justify-between gap-2 px-3 sm:px-4 lg:px-6 shrink-0 z-10 shadow-xs">
@@ -700,7 +700,7 @@ function AppContent() {
         </header>
 
         {/* Scrollable content */}
-        <main className="flex-1 min-w-0 overflow-y-auto p-3 sm:p-4 lg:p-5 relative bg-[#f4f6f8]">
+        <main className="flex-1 min-w-0 overflow-y-auto overscroll-y-contain p-3 sm:p-4 lg:p-5 relative bg-[#f4f6f8]">
           {["Dashboard", "Settings", "Intern Profile", "Organizations", "Placements", "Logbook", "My Evaluations", "Reports"].includes(activeTab) ? (
             renderMainContent()
           ) : (

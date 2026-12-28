@@ -180,7 +180,7 @@ export const EvaluationResultsPage: React.FC<{ onNavigate?: (view: string, param
             </p>
           </div>
         ) : (
-          <div className="overflow-x-auto">
+          <div className="scroll-x-contained">
             <table className="w-full min-w-[600px]">
               <thead>
                 <tr className="border-b border-gray-100">

@@ -53,7 +53,7 @@ export const ChangePasswordPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-white rounded-xl border border-black/[0.07] p-5 shadow-sm max-w-md">
+    <div className="bg-white rounded-xl border border-black/[0.07] p-5 shadow-sm w-full">
       <div className="mb-4">
         <h3 className="text-[13.5px] font-semibold text-gray-800">Security & Password</h3>
         <p className="text-[11px] text-gray-400">Update your account password regularly to keep your credentials secure.</p>

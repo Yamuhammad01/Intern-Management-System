@@ -1,6 +1,6 @@
-import React, { useState } from "react";
+import React from "react";
 import {
-  ArrowLeft, Check, Users, Building2,
+  Check, Users, Building2,
   Briefcase, Eye,
 } from "lucide-react";
 import { Breadcrumb } from "../components/reports/ReportsShared.jsx";
@@ -24,18 +24,12 @@ function NewReportPage({ navigate, userRole }) {
         <div className="flex items-center gap-3 min-w-0">
           <Breadcrumb
             crumbs={[
-              { label: "Reports", action: () => navigate("overview") },
-              { label: "New Report" },
+              { label: "Reports" },
+              { label: "Report Structure Preview" },
             ]}
           />
         </div>
         <div className="flex items-center gap-2.5 ml-auto">
-          <button
-            onClick={() => navigate("overview")}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-200 text-[12.5px] font-medium text-gray-600 hover:bg-gray-50 transition-colors"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />Back
-          </button>
           <button
             onClick={handlePreview}
             className="flex items-center gap-1.5 px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[12.5px] font-semibold transition-colors"

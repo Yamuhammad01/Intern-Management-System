@@ -209,8 +209,7 @@ function PreviewReportPage({ navigate, reportType = "intern" }) {
         <div className="min-w-0 overflow-x-auto">
           <Breadcrumb
             crumbs={[
-              { label: "Reports", action: () => navigate("overview") },
-              { label: "New Report", action: () => navigate("new-report", { reportType }) },
+              { label: "Reports", action: () => navigate("new-report", { reportType }) },
               { label: "Preview" },
             ]}
           />

@@ -165,30 +165,43 @@
     font-size: var(--text-base);
     font-weight: var(--font-weight-medium);
     line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+
+  /* Media and embedded content can never be wider than its container. */
+  img,
+  svg,
+  video,
+  canvas,
+  iframe,
+  embed,
+  object {
+    max-width: 100%;
+  }
+
+  /* Raster/video media keeps its intrinsic aspect ratio when scaled down. */
+  img,
+  video {
+    height: auto;
+  }
+}
 
 /* ────────────────────────────────────────────────────────────────────────────
    Responsive foundations
    Shared, breakpoint-driven rules that keep every screen fluid from 320px
-   phones to 1440px+ desktops. These are additive — no design tokens above are
-   changed, so the desktop experience stays exactly as designed.
+   phones to 1440px+ desktops.
    ──────────────────────────────────────────────────────────────────────────── */
-
-/* Media and embedded content can never be wider than its container. */
-img,
-svg,
-video,
-canvas,
-iframe,
-embed,
-object {
-  max-width: 100%;
-}
-
-/* Raster/video media keeps its intrinsic aspect ratio when scaled down. */
-img,
-video {
-  height: auto;
-}
 
 /* Long unbreakable strings (emails, matric numbers, reference codes) wrap
    instead of forcing the page wider than the viewport. */
@@ -247,20 +260,5 @@ video {
 @media (prefers-reduced-motion: reduce) {
   .animate-drawer-in {
     animation: none;
-  }
-}
-
-  }
-
-  button {
-    font-size: var(--text-base);
-    font-weight: var(--font-weight-medium);
-    line-height: 1.5;
-  }
-
-  input {
-    font-size: var(--text-base);
-    font-weight: var(--font-weight-normal);
-    line-height: 1.5;
   }
 }
